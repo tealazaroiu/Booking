@@ -1,0 +1,28 @@
+{
+  "bookings": [
+    {
+      "customerCode": 1234567890,
+      "startDate": "2024-01-10",
+      "payingMethod": "Card",
+      "payedSum": 250.5
+    },
+    {
+      "customerCode": 2345678901,
+      "startDate": "2024-02-15",
+      "payingMethod": "Cash",
+      "payedSum": 120.0
+    },
+    {
+      "customerCode": 3456789012,
+      "startDate": "2024-03-20",
+      "payingMethod": "Transfer",
+      "payedSum": 400.75
+    },
+    {
+      "customerCode": 4567890123,
+      "startDate": "2024-04-05",
+      "payingMethod": "Card",
+      "payedSum": 99.99
+    }
+  ]
+}
